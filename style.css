@@ -17,7 +17,7 @@
     background-color: #F5F7FA;
 }
 .colorDark{
-    color: #4D4D4D;
+    color: #141414;
 }
 .lesson{
     font-size: 44.55px;
@@ -28,9 +28,25 @@
 .heroRow{
     height: 416.95px;
 }
+.pic{
+    justify-content: center;
+    display: flex;
+    align-items: center;
+    
+}
+.pic img{
+    height: 33.41px;
+}
+.boldn{
+    justify-content: center;
+    display: flex;
+
+}
 .bold{
-    font-weight: bolder;
-    font-size: 20px;
+    font-weight: bold;
+    font-size: 19.49px;
+    text-align: center;
+    
 }
 .footercolor{
     background-color: #263238;
@@ -40,7 +56,32 @@ footer{
 }
 .light{
     color: #fff;
+    font-size: 15px;
 }
+.col-3 li{
+    color: white;
+    list-style: none;
+    text-transform: capitalize;
+}
+.company{
+    font-size: 19px;
+    font-weight: bold;
+}
+.end{
+    justify-content: center;
+    display: flex;
+}
+.email{
+    background-color: #6c7174;
+    color: white;
+    border: 1px solid #6c7174;
+    width: 200px;
+    height: 30px;
+    border-radius: 2.78px;
+    font-size: 15px;
+}
+
+
 @media only screen and (max-width: 992px){
     .navbar-nav li{
         text-align: center;
@@ -59,3 +100,4 @@ footer{
         display: none;
 }
 }
+
